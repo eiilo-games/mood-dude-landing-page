@@ -130,7 +130,7 @@ agreement field) and the trader (EU DSA) declarations:
   it was ever published) covers AdMob ads (banners on the title, map and
   store, interstitials, rewarded: continue, double coins, a free crystal
   and a Daily Gift each once per 24 hours), the consent form behind the
-  gear on the title screen, Google Analytics for Firebase, Play Games
+  settings gear on the title screen (Privacy), Google Analytics for Firebase, Play Games
   trophies from the trophy button (no leaderboard) and Play Billing
   purchases, restored automatically at launch. Crash reporting or a
   leaderboard would need a new version first (`tools/policy.mjs new`).
